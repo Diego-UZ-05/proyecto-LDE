@@ -1,0 +1,14 @@
+# Archivos compilados y temporales
+/build/
+/out/
+*.elf
+*.hex
+*.bin
+*.o
+*.d
+
+# Archivos temporales del IDE
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
